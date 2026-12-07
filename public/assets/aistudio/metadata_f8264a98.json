@@ -1,0 +1,8 @@
+{
+  "name": "Printoo.3D_27",
+  "description": "Simple Flipkart/Amazon-style e-commerce store for 3D printers, filaments, and custom 3D printed gear with instant WhatsApp order redirection and owner admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

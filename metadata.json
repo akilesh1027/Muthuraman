@@ -1,0 +1,8 @@
+{
+  "name": "Printoo.3D_27",
+  "description": "3D printers, filaments, ready-to-print gear, and custom 3D modelling studio with direct owner WhatsApp order routing and role-separated Buyer and Owner dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

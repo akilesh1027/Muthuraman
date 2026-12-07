@@ -1,0 +1,694 @@
+{
+  "storeSettings": {
+    "storeName": "Printoo.3D_27",
+    "tagline": "3D Printers, Matte Filaments & Custom 3D Modelling — Order Online & Confirm Directly on WhatsApp.",
+    "logoText": "Printoo.3D_27",
+    "primaryColor": "#F97316",
+    "secondaryColor": "#111827",
+    "whatsappNumber": "919789778495",
+    "whatsappBusinessName": "Printoo.3D_27",
+    "contactEmail": "akilan1027@gmail.com",
+    "supportPhone": "+91 90253 94907",
+    "businessAddress": "Mount - Madipakkam Road, Ullagaram, Puzhuthivakkam, Opposite to Muthoot Finance, Chennai, Tamil Nadu 600091,",
+    "freeShippingThresholdInr": 999,
+    "shippingFeeInr": 79,
+    "socialLinks": {
+      "instagram": "https://instagram.com/printoo.3d_27",
+      "youtube": "https://youtube.com/@printoo3d27",
+      "linkedin": "https://linkedin.com/company/printoo-3d-27"
+    },
+    "currency": "INR",
+    "domain": "https://ais-dev-zqmypd72kkdrzx6yfrkdwo-874284222593.asia-east1.run.app",
+    "maintenanceMode": false,
+    "policies": {
+      "aboutSummary": "Printoo.3D_27 makes buying 3D printers, precision filaments, ready-to-use 3D printed gear, and custom 3D modelling effortless. Browse the store, place your order in seconds, and confirm directly with the owner on WhatsApp.",
+      "privacySummary": "Your delivery address, phone number, reference files, and order details are stored securely and used strictly to fulfill your orders and custom 3D projects.",
+      "termsSummary": "Orders placed on Printoo.3D_27 are confirmed directly with the store owner on WhatsApp before dispatch. Early-stage orders can be cancelled from your Buyer Dashboard.",
+      "shippingSummary": "Free pan-India delivery on orders ₹999 and above. Orders below ₹999 carry a flat ₹79 shipping fee. Most items ship within 24–48 hours after WhatsApp confirmation.",
+      "refundSummary": "Orders in Placed, Awaiting WhatsApp Confirmation, Confirmed, or Packed stages can be cancelled with one click. Transit-damaged items are replaced free upon unboxing verification."
+    },
+    "updatedAt": "2026-12-03T12:04:20.237Z"
+  },
+  "ownerAccount": {
+    "id": "owner-9ccbf831-0",
+    "email": "muthuraman76146@gmail.com",
+    "displayName": "Muthuraman",
+    "passwordHash": "b2762c37972f45e659cdb24f1c15d811b394bce88577ee6762a557431b84444c3fad3256c72ce184dab0fa5226e8ddf68d4635f07a54685daaabe6357f556cb5",
+    "passwordSalt": "308416ecb7aec21d78474fda9130e13b",
+    "emailVerified": true,
+    "twoFactorEnabled": false,
+    "recoveryCodeHashes": [
+      "63269ecdb2d3937f1a5744d027124bafb3f8340ceb2e3f74420222d42493d96a",
+      "3d4a1f92492184d0dadb718974c1a7da3c5fe1bf90b2193a0d834398327e1ed0",
+      "cbafcfff6249ed8dbd4a571c1802c4c9139659614e2827685b34138b238f160b",
+      "4f480018fc82154b30972b8ab11b4d3b1f2735295883593aa1a03b2affee202c",
+      "3d9658ca98062f55d8c90e999900006ce408bc4c17842d0aa69e5a1e4c20d569",
+      "b927d7487c2dbece7b432e32fabeba1534477f5456d012ef6a28852eb5fa2860"
+    ],
+    "sessionVersion": 1,
+    "createdAt": "2026-12-03T12:01:23.607Z",
+    "updatedAt": "2026-12-03T12:01:23.607Z"
+  },
+  "authorizedAdminEmails": [
+    "muthuraman76146@gmail.com"
+  ],
+  "categories": [
+    {
+      "id": "cat-printers",
+      "name": "3D Printers",
+      "slug": "3d-printers",
+      "description": "Ready-to-print desktop FDM 3D printers calibrated for creators and workshops.",
+      "image": "/src/assets/images/product_desktop_printer_1796298114991.jpg",
+      "sortOrder": 1,
+      "active": true,
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "cat-filaments",
+      "name": "Filaments & Resins",
+      "slug": "filaments-resins",
+      "description": "Precision-wound 1.75mm PLA, matte PLA+, and PETG filament bundles.",
+      "image": "/src/assets/images/product_pla_filament_1796298114714.jpg",
+      "sortOrder": 2,
+      "active": true,
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "cat-decor",
+      "name": "3D Printed Decor",
+      "slug": "3d-printed-decor",
+      "description": "Architectural table lamps, fluted planters, and modern home accents.",
+      "image": "/src/assets/images/product_voronoi_lamp_1796298115855.jpg",
+      "sortOrder": 3,
+      "active": true,
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "cat-desk",
+      "name": "Desk & Gaming Gear",
+      "slug": "desk-gaming-gear",
+      "description": "Modular phone caddies, controller stands, and workspace organizers.",
+      "image": "/src/assets/images/product_desk_organizer_1796298114996.jpg",
+      "sortOrder": 4,
+      "active": true,
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "cat-collectibles",
+      "name": "Collectibles & Helmets",
+      "slug": "collectibles-helmets",
+      "description": "Display busts, cosplay helmets, and hand-finished collector sculptures.",
+      "image": "/src/assets/images/product_cyber_helmet_1796298115900.jpg",
+      "sortOrder": 5,
+      "active": true,
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "cat-mechanical",
+      "name": "Mechanical & Custom Parts",
+      "slug": "mechanical-custom-parts",
+      "description": "Gearbox kits, industrial enclosures, and functional engineering prototypes.",
+      "image": "/src/assets/images/hero_printoo_studio_1796298115902.jpg",
+      "sortOrder": 6,
+      "active": true,
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-volt-mk1-printer",
+      "sku": "P3D-PRT-001",
+      "title": "Printoo Volt MK1 Auto-Leveling Desktop 3D Printer",
+      "slug": "printoo-volt-mk1-desktop-3d-printer",
+      "brand": "Printoo Hardware",
+      "categoryId": "cat-printers",
+      "categoryName": "3D Printers",
+      "description": "Pre-tuned desktop FDM 3D printer featuring a rigid charcoal aluminum gantry, direct-drive high-flow extruder, magnetic PEI print bed, and touchscreen controller. Ideal for home makers, students, and rapid prototyping.",
+      "priceInr": 18999,
+      "mrpInr": 24999,
+      "stock": 9,
+      "rating": 4.8,
+      "reviewCount": 46,
+      "images": [
+        "/src/assets/images/product_desktop_printer_1796298114991.jpg",
+        "/src/assets/images/hero_printoo_studio_1796298115902.jpg"
+      ],
+      "variants": [
+        "Standard Kit (220mm Bed)",
+        "Pro Kit + 2kg PLA Bundle"
+      ],
+      "highlights": [
+        "220 × 220 × 250 mm build volume with automatic bed leveling",
+        "Direct-drive extruder rated up to 260°C for PLA, PETG & TPU",
+        "Includes 1-year warranty and WhatsApp setup assistance"
+      ],
+      "specifications": [
+        {
+          "label": "Print Technology",
+          "value": "FDM Direct Drive"
+        },
+        {
+          "label": "Build Volume",
+          "value": "220 × 220 × 250 mm"
+        },
+        {
+          "label": "Nozzle Diameter",
+          "value": "0.4 mm Brass (Interchangeable)"
+        },
+        {
+          "label": "Connectivity",
+          "value": "USB-C & MicroSD Card"
+        }
+      ],
+      "deliveryEstimate": "2–4 business days",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-20T10:00:00.000Z",
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "prod-pla-combo-4pack",
+      "sku": "P3D-FIL-004",
+      "title": "Printoo Matte PLA 1.75mm Filament Combo (4 × 1 kg Spools)",
+      "slug": "printoo-matte-pla-filament-combo-4kg",
+      "brand": "Printoo Materials",
+      "categoryId": "cat-filaments",
+      "categoryName": "Filaments & Resins",
+      "description": "Tangle-free precision-wound 1.75mm Matte PLA filament pack in Burnt Orange, Matte Black, Pure White, and Slate Gray. Vacuum-sealed with desiccant for crisp surface finishes.",
+      "priceInr": 3299,
+      "mrpInr": 4396,
+      "stock": 28,
+      "rating": 4.7,
+      "reviewCount": 84,
+      "images": [
+        "/src/assets/images/product_pla_filament_1796298114714.jpg"
+      ],
+      "variants": [
+        "4-Color Studio Pack (4 kg)",
+        "2-Color Starter Pack (Orange + Black)"
+      ],
+      "highlights": [
+        "±0.02 mm diameter accuracy for jam-free extrusion",
+        "Low-warp matte finish hides layer lines cleanly",
+        "Compatible with all standard 1.75mm FDM 3D printers"
+      ],
+      "specifications": [
+        {
+          "label": "Diameter",
+          "value": "1.75 mm (±0.02 mm)"
+        },
+        {
+          "label": "Recommended Temp",
+          "value": "195°C – 215°C"
+        },
+        {
+          "label": "Net Weight",
+          "value": "4 kg Total (4 × 1 kg)"
+        },
+        {
+          "label": "Spool Type",
+          "value": "Reusable Clear Spool"
+        }
+      ],
+      "deliveryEstimate": "2–3 business days",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-21T10:00:00.000Z",
+      "updatedAt": "2026-12-03T11:59:23.038Z"
+    },
+    {
+      "id": "prod-hex-desk-organizer",
+      "sku": "P3D-DSK-012",
+      "title": "HexaGrid Modular Phone Dock & Pen Organizer Caddy",
+      "slug": "hexagrid-modular-phone-dock-pen-organizer",
+      "brand": "Printoo Living",
+      "categoryId": "cat-desk",
+      "categoryName": "Desk & Gaming Gear",
+      "description": "Clean geometric desk organizer featuring angled cable-pass smartphone dock and dual hexagonal stationery cups. Printed in durable carbon-matte PLA with subtle burnt-orange chamfer trim.",
+      "priceInr": 799,
+      "mrpInr": 1199,
+      "stock": 33,
+      "rating": 4.6,
+      "reviewCount": 52,
+      "images": [
+        "/src/assets/images/product_desk_organizer_1796298114996.jpg"
+      ],
+      "variants": [
+        "Charcoal + Burnt Orange",
+        "All Matte Black",
+        "Stone White + Copper"
+      ],
+      "highlights": [
+        "Bottom charging cable cutout fits MagSafe & USB-C cords",
+        "Anti-slip silicone base pads pre-installed",
+        "Custom name engraving available via WhatsApp after order"
+      ],
+      "specifications": [
+        {
+          "label": "Dimensions",
+          "value": "210 × 125 × 105 mm"
+        },
+        {
+          "label": "Material",
+          "value": "Matte Bio-PLA+"
+        },
+        {
+          "label": "Weight",
+          "value": "260 g"
+        }
+      ],
+      "deliveryEstimate": "3–4 business days",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-22T10:00:00.000Z",
+      "updatedAt": "2026-12-03T12:07:48.465Z"
+    },
+    {
+      "id": "prod-voronoi-table-lamp",
+      "sku": "P3D-DEC-021",
+      "title": "Voronoi Lattice Architectural LED Table Lamp",
+      "slug": "voronoi-lattice-architectural-table-lamp",
+      "brand": "Printoo Living",
+      "categoryId": "cat-decor",
+      "categoryName": "3D Printed Decor",
+      "description": "Sculptural Voronoi-patterned table lamp that casts soft geometric ambient shadows across bedrooms and living rooms. Comes ready-to-plug with a warm 2700K E27 LED bulb and braided cord.",
+      "priceInr": 1499,
+      "mrpInr": 2199,
+      "stock": 15,
+      "rating": 4.8,
+      "reviewCount": 39,
+      "images": [
+        "/src/assets/images/product_voronoi_lamp_1796298115855.jpg"
+      ],
+      "variants": [
+        "Matte Charcoal + Warm Bulb",
+        "Sunset Amber + Warm Bulb"
+      ],
+      "highlights": [
+        "Includes energy-saving warm LED bulb & inline switch cord",
+        "Heat-safe PETG core keeps shade cool during long use",
+        "Seamless single-piece architectural lattice print"
+      ],
+      "specifications": [
+        {
+          "label": "Dimensions",
+          "value": "240 × 240 × 210 mm"
+        },
+        {
+          "label": "Socket & Plug",
+          "value": "E27 Holder, Indian 2-Pin Plug"
+        },
+        {
+          "label": "Cord Length",
+          "value": "1.5 m Braided Switch Cable"
+        }
+      ],
+      "deliveryEstimate": "3–5 business days",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-24T10:00:00.000Z",
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "prod-tactical-visor-helmet",
+      "sku": "P3D-COL-031",
+      "title": "Vanguard Modular Cosplay Helmet (Full-Scale Display Edition)",
+      "slug": "vanguard-modular-cosplay-helmet",
+      "brand": "Printoo Collectibles",
+      "categoryId": "cat-collectibles",
+      "categoryName": "Collectibles & Helmets",
+      "description": "Life-size 1:1 wearable and shelf-ready sci-fi visor helmet printed in tough ABS-like resin and PETG shell with magnetic faceplate latches and cushioned interior pads.",
+      "priceInr": 4499,
+      "mrpInr": 5999,
+      "stock": 5,
+      "rating": 4.9,
+      "reviewCount": 24,
+      "images": [
+        "/src/assets/images/product_cyber_helmet_1796298115900.jpg"
+      ],
+      "variants": [
+        "Titanium + Burnt Orange",
+        "Primed Matte Gray (Ready to Paint)"
+      ],
+      "highlights": [
+        "Magnetic quick-release front visor assembly",
+        "Fits head circumferences 56–61 cm comfortably",
+        "Includes weighted desktop display pedestal"
+      ],
+      "specifications": [
+        {
+          "label": "Scale",
+          "value": "1:1 Full Wearable Size"
+        },
+        {
+          "label": "Weight",
+          "value": "890 g"
+        },
+        {
+          "label": "Shell Thickness",
+          "value": "3.2 mm Reinforced PETG"
+        }
+      ],
+      "deliveryEstimate": "5–7 business days",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-26T10:00:00.000Z",
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "prod-planetary-gearbox-kit",
+      "sku": "P3D-MEC-041",
+      "title": "12:1 Compound Planetary Gearbox Working STEM Kit",
+      "slug": "compound-planetary-gearbox-working-kit",
+      "brand": "Printoo Engineering",
+      "categoryId": "cat-mechanical",
+      "categoryName": "Mechanical & Custom Parts",
+      "description": "Pre-printed precision helical planetary gearbox kit with genuine 608ZZ steel bearings and M3 stainless fasteners. Ideal for robotics joints, classrooms, and mechanical demos.",
+      "priceInr": 1599,
+      "mrpInr": 2199,
+      "stock": 14,
+      "rating": 4.7,
+      "reviewCount": 22,
+      "images": [
+        "/src/assets/images/product_cyber_helmet_1796298115900.jpg"
+      ],
+      "variants": [
+        "Carbon PETG + Bearings Kit",
+        "Pre-Assembled Ready Unit"
+      ],
+      "highlights": [
+        "Smooth 12:1 torque reduction with helical involute gears",
+        "NEMA-17 motor mount compatibility included",
+        "All steel bearings and M3 bolts supplied in box"
+      ],
+      "specifications": [
+        {
+          "label": "Gear Ratio",
+          "value": "12:1 Reduction"
+        },
+        {
+          "label": "Dimensions",
+          "value": "115 × 115 × 96 mm"
+        },
+        {
+          "label": "Material",
+          "value": "Carbon-Reinforced PETG"
+        }
+      ],
+      "deliveryEstimate": "3–5 business days",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-28T10:00:00.000Z",
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "prod-studio-enclosure-service",
+      "sku": "P3D-MEC-045",
+      "title": "Custom Electronics & IoT Project Enclosure (Made to Order)",
+      "slug": "custom-electronics-iot-enclosure-print",
+      "brand": "Printoo Engineering",
+      "categoryId": "cat-mechanical",
+      "categoryName": "Mechanical & Custom Parts",
+      "description": "Custom-sized 3D printed ABS/PETG hardware enclosure for Arduino, Raspberry Pi, or custom PCBs. Place your order and share dimensions or STL files directly with us on WhatsApp or your Buyer Dashboard.",
+      "priceInr": 999,
+      "mrpInr": 1499,
+      "stock": 50,
+      "rating": 4.9,
+      "reviewCount": 37,
+      "images": [
+        "/src/assets/images/hero_printoo_studio_1796298115902.jpg"
+      ],
+      "variants": [
+        "Compact (Up to 120mm)",
+        "Medium (Up to 200mm)"
+      ],
+      "highlights": [
+        "Share PCB measurements or STL file directly on WhatsApp after ordering",
+        "Brass threaded heat-set inserts installed on request",
+        "Industrial matte black PETG or heat-resistant ABS"
+      ],
+      "specifications": [
+        {
+          "label": "Tolerance",
+          "value": "±0.15 mm Precision"
+        },
+        {
+          "label": "Lead Time",
+          "value": "2–4 Days Custom Print"
+        }
+      ],
+      "deliveryEstimate": "4–6 business days",
+      "featured": false,
+      "active": true,
+      "createdAt": "2026-11-29T10:00:00.000Z",
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    },
+    {
+      "id": "prod-faceted-cable-dock",
+      "sku": "P3D-DSK-048",
+      "title": "Studio Dual-Bay Tablet & Laptop Vertical Desk Stand",
+      "slug": "studio-dual-bay-laptop-desk-stand",
+      "brand": "Printoo Living",
+      "categoryId": "cat-desk",
+      "categoryName": "Desk & Gaming Gear",
+      "description": "Heavy-base low-poly aluminum-reinforced 3D printed vertical cradle holding one laptop and one tablet upright to keep studio desks clutter-free.",
+      "priceInr": 1199,
+      "mrpInr": 1699,
+      "stock": 20,
+      "rating": 4.7,
+      "reviewCount": 19,
+      "images": [
+        "/src/assets/images/product_desk_organizer_1796298114996.jpg"
+      ],
+      "variants": [
+        "Charcoal + Burnt Orange",
+        "All Matte Black"
+      ],
+      "highlights": [
+        "Soft felt-lined interior grooves protect anodized laptops",
+        "Weighted internal infill for zero tipping"
+      ],
+      "specifications": [
+        {
+          "label": "Slot Width",
+          "value": "Adjustable 14–24 mm"
+        },
+        {
+          "label": "Material",
+          "value": "Matte PLA+"
+        }
+      ],
+      "deliveryEstimate": "3–4 business days",
+      "featured": false,
+      "active": true,
+      "createdAt": "2026-11-30T10:00:00.000Z",
+      "updatedAt": "2026-12-03T11:54:08.214Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-volt-mk1-printer",
+      "userId": "seed-user-1",
+      "authorName": "Karthik Rajan",
+      "rating": 5,
+      "title": "Super clean first prints right out of the box",
+      "comment": "Ordered through the site and confirmed delivery details on WhatsApp in two minutes. Auto-leveling worked great on my very first benchy print.",
+      "verifiedPurchase": true,
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "productId": "prod-pla-combo-4pack",
+      "userId": "seed-user-2",
+      "authorName": "Sneha Nair",
+      "rating": 5,
+      "title": "Zero stringing and rich matte colors",
+      "comment": "The burnt orange and matte black spools look phenomenal for desk accessories. Vacuum seal arrived intact.",
+      "verifiedPurchase": true,
+      "createdAt": "2026-11-29T14:15:00.000Z"
+    },
+    {
+      "id": "rev-3",
+      "productId": "prod-hex-desk-organizer",
+      "userId": "seed-user-3",
+      "authorName": "Rohan Mehta",
+      "rating": 5,
+      "title": "Cleanest desk organizer under 1000 rupees",
+      "comment": "Asked for my initials on WhatsApp after placing the order and they printed it neatly on the front edge.",
+      "verifiedPurchase": true,
+      "createdAt": "2026-12-03T11:54:08.214Z"
+    }
+  ],
+  "buyers": [
+    {
+      "id": "buyer-925bc579-99b",
+      "email": "akilan1027@gmail.com",
+      "displayName": "Akilesh",
+      "phone": "9025394907",
+      "wishlistIds": [],
+      "authProvider": "password",
+      "role": "buyer",
+      "sessionVersion": 1,
+      "passwordHash": "e49a220e5abb648d2665f89cdd407ee73acb8ce581d842ffa40daace2bdde9e06c7eba6e70e9ad09fccc8ba744b2f0b81582e7762de3369946904fb8d421f974",
+      "passwordSalt": "cf88f4915c0faba78a9f0a44b9245d88",
+      "createdAt": "2026-12-03T11:55:30.696Z",
+      "updatedAt": "2026-12-03T11:56:29.545Z",
+      "defaultAddress": {
+        "fullName": "Akilesh",
+        "phone": "9025394907",
+        "email": "akilan1027@gmail.com",
+        "street": "Rolex Men's Hostel",
+        "city": "Chennai",
+        "state": "Tamilnadu",
+        "pincode": "600047"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-fea7d1f4-b54",
+      "orderNumber": "P3D-431297",
+      "idempotencyKey": "idem-1796299630467-tmr1qauq",
+      "buyerId": "buyer-925bc579-99b",
+      "customerName": "Akilesh",
+      "customerPhone": "9025394907",
+      "customerEmail": "akilan1027@gmail.com",
+      "shippingAddress": {
+        "fullName": "Akilesh",
+        "phone": "9025394907",
+        "email": "akilan1027@gmail.com",
+        "street": "Rolex Men's Hostel",
+        "city": "Chennai",
+        "state": "Tamilnadu",
+        "pincode": "600047"
+      },
+      "items": [
+        {
+          "productId": "prod-hex-desk-organizer",
+          "sku": "P3D-DSK-012",
+          "title": "HexaGrid Modular Phone Dock & Pen Organizer Caddy",
+          "priceInr": 799,
+          "mrpInr": 1199,
+          "quantity": 1,
+          "selectedVariant": "Charcoal + Burnt Orange",
+          "image": "/src/assets/images/product_desk_organizer_1796298114996.jpg"
+        }
+      ],
+      "subtotalInr": 799,
+      "shippingFeeInr": 79,
+      "totalInr": 878,
+      "status": "Awaiting WhatsApp Confirmation",
+      "whatsappUrl": "https://wa.me/919789778495?text=Hello%20*Printoo.3D_27*!%20I%20just%20placed%20an%20order%20on%20your%20website.%0A%0A*Order%20ID%3A*%20P3D-431297%0A%0A*Customer%3A*%20Akilesh%0A%0A*Phone%3A*%209025394907%0A%0A*Ordered%20Items%3A*%0AHexaGrid%20Modular%20Phone%20Dock%20%26%20Pen%20Organizer%20Caddy%20(Charcoal%20%2B%20Burnt%20Orange)%20%C3%97%201%20%E2%80%94%20%E2%82%B9799%0A%0A*Subtotal%3A*%20%E2%82%B9799%0A%0A*Delivery%3A*%20%E2%82%B979%0A%0A*Total%20Payable%3A*%20%E2%82%B9878%0A%0A*Delivery%20Address%3A*%20Rolex%20Men's%20Hostel%2C%20Chennai%2C%20Tamilnadu%20-%20600047%0A%0APlease%20confirm%20my%20order.",
+      "whatsappMessage": "Hello *Printoo.3D_27*! I just placed an order on your website.\n\n*Order ID:* P3D-431297\n\n*Customer:* Akilesh\n\n*Phone:* 9025394907\n\n*Ordered Items:*\nHexaGrid Modular Phone Dock & Pen Organizer Caddy (Charcoal + Burnt Orange) × 1 — ₹799\n\n*Subtotal:* ₹799\n\n*Delivery:* ₹79\n\n*Total Payable:* ₹878\n\n*Delivery Address:* Rolex Men's Hostel, Chennai, Tamilnadu - 600047\n\nPlease confirm my order.",
+      "whatsappConfirmed": false,
+      "receiptToken": "a4d1914df48d02edeab892c0926f5bf9f7a26f53b2f51a98",
+      "createdAt": "2026-12-03T12:07:48.465Z",
+      "updatedAt": "2026-12-03T12:07:48.465Z"
+    },
+    {
+      "id": "ord-05c224de-eec",
+      "orderNumber": "P3D-367478",
+      "idempotencyKey": "idem-1796298952139-nuyvhkut",
+      "buyerId": "buyer-925bc579-99b",
+      "customerName": "Akilesh",
+      "customerPhone": "9025394907",
+      "customerEmail": "akilan1027@gmail.com",
+      "shippingAddress": {
+        "fullName": "Akilesh",
+        "phone": "9025394907",
+        "email": "akilan1027@gmail.com",
+        "street": "Rolex Men's Hostel",
+        "city": "Chennai",
+        "state": "Tamilnadu",
+        "pincode": "600047"
+      },
+      "items": [
+        {
+          "productId": "prod-pla-combo-4pack",
+          "sku": "P3D-FIL-004",
+          "title": "Printoo Matte PLA 1.75mm Filament Combo (4 × 1 kg Spools)",
+          "priceInr": 3299,
+          "mrpInr": 4396,
+          "quantity": 1,
+          "selectedVariant": "4-Color Studio Pack (4 kg)",
+          "image": "/src/assets/images/product_pla_filament_1796298114714.jpg"
+        }
+      ],
+      "subtotalInr": 3299,
+      "shippingFeeInr": 0,
+      "totalInr": 3299,
+      "status": "Cancelled",
+      "whatsappUrl": "https://wa.me/919025394907?text=Hello%20*Printoo.3D_27*!%20I%20just%20placed%20an%20order%20on%20your%20website.%0A%0A*Order%20ID%3A*%20P3D-367478%0A%0A*Customer%3A*%20Akilesh%0A%0A*Phone%3A*%209025394907%0A%0A*Ordered%20Items%3A*%0APrintoo%20Matte%20PLA%201.75mm%20Filament%20Combo%20(4%20%C3%97%201%20kg%20Spools)%20(4-Color%20Studio%20Pack%20(4%20kg))%20%C3%97%201%20%E2%80%94%20%E2%82%B93%2C299%0A%0A*Subtotal%3A*%20%E2%82%B93%2C299%0A%0A*Delivery%3A*%20FREE%0A%0A*Total%20Payable%3A*%20%E2%82%B93%2C299%0A%0A*Delivery%20Address%3A*%20Rolex%20Men's%20Hostel%2C%20Chennai%2C%20Tamilnadu%20-%20600047%0A%0APlease%20confirm%20my%20order.",
+      "whatsappMessage": "Hello *Printoo.3D_27*! I just placed an order on your website.\n\n*Order ID:* P3D-367478\n\n*Customer:* Akilesh\n\n*Phone:* 9025394907\n\n*Ordered Items:*\nPrintoo Matte PLA 1.75mm Filament Combo (4 × 1 kg Spools) (4-Color Studio Pack (4 kg)) × 1 — ₹3,299\n\n*Subtotal:* ₹3,299\n\n*Delivery:* FREE\n\n*Total Payable:* ₹3,299\n\n*Delivery Address:* Rolex Men's Hostel, Chennai, Tamilnadu - 600047\n\nPlease confirm my order.",
+      "whatsappConfirmed": false,
+      "receiptToken": "4601ff0d2d16f1af942997dd9f4c615bee1d55235adaa134",
+      "createdAt": "2026-12-03T11:56:29.545Z",
+      "updatedAt": "2026-12-03T11:59:23.038Z",
+      "cancellationReason": "Cancelled from confirmation page",
+      "cancelledBy": "buyer",
+      "cancelledAt": "2026-12-03T11:59:23.038Z"
+    }
+  ],
+  "customProjects": [],
+  "payments": [
+    {
+      "id": "pay-6c75b57f-d",
+      "sourceType": "order",
+      "sourceId": "ord-fea7d1f4-b54",
+      "referenceNumber": "P3D-431297",
+      "buyerId": "buyer-925bc579-99b",
+      "customerName": "Akilesh",
+      "amountInr": 878,
+      "method": "WhatsApp Direct Confirmation",
+      "status": "Pending",
+      "createdAt": "2026-12-03T12:07:48.465Z"
+    },
+    {
+      "id": "pay-0923cd07-8",
+      "sourceType": "order",
+      "sourceId": "ord-05c224de-eec",
+      "referenceNumber": "P3D-367478",
+      "buyerId": "buyer-925bc579-99b",
+      "customerName": "Akilesh",
+      "amountInr": 3299,
+      "method": "WhatsApp Direct Confirmation",
+      "status": "Pending",
+      "createdAt": "2026-12-03T11:56:29.545Z"
+    }
+  ],
+  "adminLogs": [
+    {
+      "id": "log-35c7633a-b41",
+      "createdAt": "2026-12-03T12:04:20.237Z",
+      "actorId": "owner-9ccbf831-0",
+      "actorEmail": "muthuraman76146@gmail.com",
+      "action": "SETTINGS_UPDATED",
+      "targetType": "settings",
+      "targetId": "default",
+      "summary": "Updated store settings (Business WhatsApp: 919789778495, Free delivery ≥ ₹999)."
+    },
+    {
+      "id": "log-6902ce50-25a",
+      "createdAt": "2026-12-03T12:01:23.607Z",
+      "actorId": "owner-9ccbf831-0",
+      "actorEmail": "muthuraman76146@gmail.com",
+      "action": "INITIAL_OWNER_CREATED",
+      "targetType": "owner",
+      "targetId": "owner-9ccbf831-0",
+      "summary": "Initial owner account configured for muthuraman76146@gmail.com. Setup endpoint is now locked."
+    },
+    {
+      "id": "log-f71b3f56",
+      "actorId": "system",
+      "actorEmail": "system@printoo3d.local",
+      "action": "STOREFRONT_INITIALIZED",
+      "targetType": "store",
+      "targetId": "default",
+      "summary": "Printoo.3D_27 initialized with catalog products, WhatsApp checkout routing, and role-separated Buyer/Owner auth.",
+      "createdAt": "2026-12-03T11:54:08.214Z"
+    }
+  ],
+  "subscribers": [],
+  "contactMessages": []
+}
